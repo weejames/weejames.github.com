@@ -8,8 +8,8 @@
     --accent: #185fa5;
     --flags: #e0752d;
     --flags-tint: #fff4ea;
-    --calfeed: #185fa5;
-    --calfeed-tint: #eaf2fb;
+    --broadcal: #185fa5;
+    --broadcal-tint: #eaf2fb;
     --live: #1f7a4d;
     --live-tint: #e6f4ec;
     --code-bg: #2c2c2a;
@@ -31,8 +31,8 @@
         --accent: #64a8f0;
         --flags: #f0954f;
         --flags-tint: #2b1e14;
-        --calfeed: #64a8f0;
-        --calfeed-tint: #142233;
+        --broadcal: #64a8f0;
+        --broadcal-tint: #142233;
         --live: #5fcf96;
         --live-tint: #13291e;
         --code-bg: #0b0b0c;
@@ -82,7 +82,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.015em; }
     overflow: hidden;
 }
 .ap-app.is-flags { --tone: var(--flags); --tint: var(--flags-tint); }
-.ap-app.is-calfeed { --tone: var(--calfeed); --tint: var(--calfeed-tint); }
+.ap-app.is-broadcal { --tone: var(--broadcal); --tint: var(--broadcal-tint); }
 
 .ap-app-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
 .ap-app-head img { border-radius: 16px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }

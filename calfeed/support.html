@@ -1,70 +1,15 @@
 ---
-layout: calfeed
-title: Support
+layout: null
 permalink: /calfeed/support/
-description: Help with setting up and using CalFeed.
 ---
-
-<div class="cf-wrap cf-narrow cf-doc">
-    <h1>Support</h1>
-    <p class="cf-updated">Help with setting up and using CalFeed.</p>
-
-    <div class="cf-callout">
-        <p>Can't find your answer below? Email <a href="mailto:calfeed@jamesconstable.co.uk">calfeed@jamesconstable.co.uk</a> and I'll get back to you. It helps to include your macOS version and what the <code>/health</code> page shows.</p>
-    </div>
-
-    <h2>Getting started</h2>
-    <ol>
-        <li>Open CalFeed and allow full Calendar access.</li>
-        <li>Select the calendars you want to publish in the menu bar panel.</li>
-        <li>Copy the feed URL and add it wherever you want to subscribe, for example Home Assistant's Remote Calendar integration.</li>
-    </ol>
-    <p>Your feed is at <code>http://&lt;your-mac&gt;:8765/calendar.ics</code>, and a status page is at <code>http://&lt;your-mac&gt;:8765/health</code>.</p>
-
-    <h2>Common questions</h2>
-
-    <details>
-        <summary>The feed URL doesn't load from another device</summary>
-        <ul>
-            <li>Make sure both devices are on the same network.</li>
-            <li>If macOS asked whether CalFeed can accept incoming connections, choose Allow. You can change this in System Settings → Network → Firewall → Options.</li>
-            <li>Try the <code>.local</code> address shown in CalFeed instead of the IP address, or the other way round.</li>
-            <li>Open the <code>/health</code> URL to check CalFeed is running.</li>
-        </ul>
-    </details>
-
-    <details>
-        <summary>CalFeed says calendar access is off</summary>
-        <p>Open System Settings → Privacy &amp; Security → Calendars and give CalFeed full access. CalFeed's settings have a button that takes you straight there.</p>
-    </details>
-
-    <details>
-        <summary>The address keeps changing</summary>
-        <p>Give your Mac a fixed IP address in your router's settings, or use the <code>.local</code> URL, which follows your Mac's name rather than its IP.</p>
-    </details>
-
-    <details>
-        <summary>I get "Forbidden" when I open the feed</summary>
-        <p>You've set an access token. Add <code>?token=</code> followed by your token to the end of the URL. The URL CalFeed copies for you already includes it.</p>
-    </details>
-
-    <details>
-        <summary>CalFeed says the port is in use</summary>
-        <p>Another app is already using port 8765. Quit that app, or choose a different port in CalFeed's settings and update the URL wherever you've subscribed.</p>
-    </details>
-
-    <details>
-        <summary>A change in Calendar isn't showing up</summary>
-        <p>CalFeed updates its feed within a few seconds of a change. Apps that subscribe to the feed check it on their own schedule, though, so it may take a while to appear there. Check the refresh settings in the app you're subscribing from.</p>
-    </details>
-
-    <details>
-        <summary>Does my Mac need to stay on?</summary>
-        <p>Yes. The feed is served from your Mac, so it's only available while your Mac is awake and CalFeed is running. To keep it running after a restart, turn on Launch at login: CalFeed offers it after setup, or you can switch it on in Settings › General. CalFeed also refreshes the feed as soon as your Mac wakes.</p>
-    </details>
-
-    <details>
-        <summary>Is my calendar data sent anywhere?</summary>
-        <p>No. CalFeed can't connect to the internet and collects nothing. See the <a href="/calfeed/privacy/">privacy policy</a> for details.</p>
-    </details>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>BroadCal</title>
+    <link rel="canonical" href="/broadcal/support/">
+    <meta http-equiv="refresh" content="0; url=/broadcal/support/">
+    <meta name="robots" content="noindex">
+</head>
+<body><p>CalFeed is now BroadCal. <a href="/broadcal/support/">Continue to the new page.</a></p></body>
+</html>
