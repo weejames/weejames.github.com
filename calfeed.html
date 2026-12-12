@@ -1,0 +1,30 @@
+---
+layout: default
+title: CalFeed
+---
+
+<div class="row">
+    <div class="col col-3">
+        <img src="img/calfeed/icon.png" alt="CalFeed app icon" width="128" height="128">
+    </div>
+    <div class="col col-9">
+        <h2 class="title h2">CalFeed</h2>
+        <p>A macOS menu bar app that publishes the Apple Calendar calendars you choose as an iCalendar (<code>.ics</code>) feed on your local network.</p>
+    </div>
+</div>
+
+<p>Anything that can subscribe to a calendar URL can read the feed, for example Home Assistant's <strong>Remote Calendar</strong> integration. You don't need an Apple login or a public URL.</p>
+
+<h3 class="title h3">How it works</h3>
+<ol>
+    <li>Launch CalFeed and allow Calendar access.</li>
+    <li>Tick the calendars you want to publish in the menu bar panel.</li>
+    <li>Subscribe to <code>http://&lt;mac-ip&gt;:8765/calendar.ics</code> from Home Assistant, or anything else that reads calendar feeds.</li>
+</ol>
+
+<p>The feed rebuilds itself when your calendars change, at midnight, when the Mac wakes, and on a regular timer. You can protect it with an access token.</p>
+
+<h3 class="title h3">Requirements</h3>
+<p>macOS 14 or later on Apple silicon. The app is sandboxed, collects no data, and only needs Calendar access and permission to accept incoming connections.</p>
+
+<p><a href="/">&larr; Back</a></p>
