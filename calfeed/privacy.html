@@ -1,0 +1,50 @@
+---
+layout: calfeed
+title: Privacy policy
+permalink: /calfeed/privacy/
+description: CalFeed's privacy policy. CalFeed collects no data and never sends your calendars off your network.
+---
+
+<div class="cf-wrap cf-narrow cf-doc">
+    <h1>Privacy policy</h1>
+    <p class="cf-updated">Last updated 12 December 2026</p>
+
+    <div class="cf-callout">
+        <p><strong>In short:</strong> CalFeed doesn't collect, store or share any of your data with me or anyone else. Your calendars are only served from your Mac to devices on your own network that ask for the feed.</p>
+    </div>
+
+    <h2>What CalFeed accesses</h2>
+    <p>CalFeed asks for full access to your calendars through macOS. It reads events only from the calendars you choose to publish, and only so it can build the feed. It never changes or deletes your events.</p>
+
+    <h2>Where your data goes</h2>
+    <p>CalFeed runs a small web server on your Mac. When a device on your network requests the feed URL, CalFeed sends it the events from your chosen calendars as an iCalendar (<code>.ics</code>) file. That is the only time calendar data leaves the app.</p>
+    <p>CalFeed is sandboxed by macOS and has no permission to make outbound internet connections. It can't send your data to me, to an analytics service, or anywhere else.</p>
+
+    <h2>What CalFeed stores on your Mac</h2>
+    <ul>
+        <li>Your settings, such as which calendars you've chosen, the port, and the optional access token.</li>
+        <li>A cached copy of the latest feed, so it can serve it straight away after a restart.</li>
+        <li>Diagnostic logs in the macOS system log, which stay on your Mac.</li>
+    </ul>
+    <p>Deleting CalFeed removes all of this.</p>
+
+    <h2>What CalFeed doesn't do</h2>
+    <ul>
+        <li>No accounts or sign-in</li>
+        <li>No analytics, tracking or advertising</li>
+        <li>No crash reporting to third parties</li>
+        <li>No data sold or shared with anyone</li>
+    </ul>
+
+    <h2>Keeping your feed private</h2>
+    <p>The feed is served over plain HTTP on your local network, so anyone on that network who knows the URL can read it. If you share your network with people you don't trust, set an access token in CalFeed's settings so the feed only works with <code>?token=…</code> on the end of the URL. Only publish calendars you're happy for devices on your network to see.</p>
+
+    <h2>Children</h2>
+    <p>CalFeed doesn't knowingly collect information from anyone, including children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, I'll update this page and the date above.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy? Email <a href="mailto:calfeed@jamesconstable.co.uk">calfeed@jamesconstable.co.uk</a>.</p>
+</div>
