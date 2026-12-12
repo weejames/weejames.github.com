@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} · {% endif %}CalFeed</title>
+    <meta name="description" content="{{ page.description | default: 'CalFeed publishes the Apple Calendar calendars you choose as an ICS feed on your local network.' }}">
+    <link rel="icon" href="/img/calfeed/icon.png">
+    <link rel="apple-touch-icon" href="/img/calfeed/icon.png">
+    <link rel="stylesheet" href="/css/calfeed.css">
+</head>
+<body>
+<header class="cf-nav">
+    <div class="cf-wrap cf-nav-inner">
+        <a class="cf-brand" href="/calfeed/"><img src="/img/calfeed/icon.png" alt="" width="28" height="28">CalFeed</a>
+        <nav>
+            <a href="/calfeed/support/">Support</a>
+            <a href="/calfeed/privacy/">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+{{ content }}
+</main>
+
+<footer class="cf-footer">
+    <div class="cf-wrap">
+        <p>CalFeed is made by <a href="/">James Constable</a> in Glasgow.</p>
+        <p><a href="/calfeed/support/">Support</a> · <a href="/calfeed/privacy/">Privacy policy</a> · <a href="mailto:calfeed@jamesconstable.co.uk">calfeed@jamesconstable.co.uk</a></p>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+---
+layout: calfeed
+permalink: /calfeed/
+description: CalFeed is a Mac menu bar app that publishes the Apple Calendar calendars you choose as an ICS feed on your local network, ready for Home Assistant.
+app_store_url:
+---
+
+<section class="cf-hero">
+    <div class="cf-wrap">
+        <img src="/img/calfeed/icon.png" alt="CalFeed app icon">
+        <h1>CalFeed</h1>
+        <p class="cf-tagline">Your Mac's calendars, as a feed on your home network.</p>
+        {% if page.app_store_url %}
+        <a class="cf-button" href="{{ page.app_store_url }}">Download on the Mac App Store</a>
+        {% else %}
+        <span class="cf-button is-soon">Coming soon to the Mac App Store</span>
+        {% endif %}
+        <p class="cf-meta">For macOS 14 or later on Apple silicon</p>
+    </div>
+</section>
+
+<section class="cf-section is-soft">
+    <div class="cf-wrap">
+        <div class="cf-section-head">
+            <h2>Pick calendars. Get a URL.</h2>
+            <p>CalFeed lives in your menu bar and serves the calendars you tick as a standard iCalendar feed. Anything that can subscribe to a calendar URL can read it, with no Apple login and no public address.</p>
+        </div>
+        <div class="cf-features">
+            <div class="cf-feature">
+                <div class="cf-feature-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                </div>
+                <h3>Stays on your network</h3>
+                <p>The feed is served from your Mac to your local network only. CalFeed can't make outbound connections, and it collects nothing.</p>
+            </div>
+            <div class="cf-feature">
+                <div class="cf-feature-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.9-4M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.9 4M20 20v-4h-4"/></svg>
+                </div>
+                <h3>Always up to date</h3>
+                <p>The feed rebuilds when your calendars change, at midnight, when your Mac wakes, and on a regular timer.</p>
+            </div>
+            <div class="cf-feature">
+                <div class="cf-feature-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
+                </div>
+                <h3>Made for Home Assistant</h3>
+                <p>Paste the URL into Home Assistant's Remote Calendar integration and your family calendar shows up on your dashboards.</p>
+            </div>
+            <div class="cf-feature">
+                <div class="cf-feature-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></svg>
+                </div>
+                <h3>Optional access token</h3>
+                <p>Add a token so only devices with the full URL can read your feed. Your choice of port, too.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cf-section">
+    <div class="cf-wrap">
+        <div class="cf-section-head">
+            <h2>A plain ICS feed</h2>
+            <p>No accounts and no proprietary format. Just a standard calendar file that your other tools already understand.</p>
+        </div>
+        <div class="cf-flow">
+            <span>Apple Calendar</span><b>→</b><span class="is-app">CalFeed</span><b>→</b><span>Home Assistant, or anything else</span>
+        </div>
+<div class="cf-code"><span class="k">$</span> curl http://my-mac.local:8765/calendar.ics
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//weejames//CalFeed//EN
+BEGIN:VEVENT
+SUMMARY:<span class="v">Football training</span>
+DTSTART:<span class="v">20261213T100000Z</span>
+DTEND:<span class="v">20261213T113000Z</span>
+END:VEVENT
+<span class="c">…</span>
+END:VCALENDAR</div>
+    </div>
+</section>
+
+<section class="cf-section is-soft">
+    <div class="cf-wrap">
+        <div class="cf-section-head">
+            <h2>Set up in a minute</h2>
+        </div>
+        <ol class="cf-steps">
+            <li><h3>Open CalFeed</h3><p>Allow full Calendar access when macOS asks. CalFeed starts at login from then on.</p></li>
+            <li><h3>Tick your calendars</h3><p>Choose exactly which calendars to publish from the menu bar panel. Everything else stays private.</p></li>
+            <li><h3>Copy the feed URL</h3><p>In Home Assistant, go to Settings → Devices &amp; services → Add integration → Remote Calendar, and paste it in.</p></li>
+        </ol>
+    </div>
+</section>
