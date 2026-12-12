@@ -1,0 +1,93 @@
+---
+layout: apps
+permalink: /apps/
+title: Apps · James Constable
+description: Small, private apps for iPhone, iPad and Mac by James Constable. Just Flags helps young children learn the flags of the world; CalFeed puts your Mac's calendars on your home network.
+---
+
+<section class="ap-hero">
+    <div class="ap-wrap">
+        <p class="ap-eyebrow">Apps by James Constable</p>
+        <h1>Small apps that do one thing well.</h1>
+        <p class="ap-lede">I build simple, private apps for Apple devices from Glasgow. No ads, no accounts, and nothing collected about you.</p>
+    </div>
+</section>
+
+<section class="ap-apps">
+    <div class="ap-wrap">
+
+        <article class="ap-app is-flags">
+            <div class="ap-app-body">
+                <div class="ap-app-head">
+                    <img src="/img/justflags/icon.png" alt="Just Flags app icon" width="72" height="72">
+                    <div>
+                        <h2>Just Flags</h2>
+                        <p class="ap-platform">iPhone and iPad · Free</p>
+                        <span class="ap-status is-live">On the App Store</span>
+                    </div>
+                </div>
+                <p class="ap-tagline">Swipe through every flag in the world and tap one to hear its name.</p>
+                <p>Built for young children: big, bright flag cards for all 198 countries, each name read aloud, an A to Z bar to jump around, and everything works offline.</p>
+                <ul class="ap-points">
+                    <li>198 flags, including England, Scotland and Wales</li>
+                    <li>Tap a flag to hear its name</li>
+                    <li>No ads, purchases or data collected</li>
+                </ul>
+                <div class="ap-actions">
+                    <a class="ap-button" href="https://apps.apple.com/app/id6826595814">Get it on the App Store</a>
+                    <a class="ap-link" href="https://justflags.app">Visit justflags.app →</a>
+                </div>
+            </div>
+            <div class="ap-app-visual">
+                <div class="ap-ipad">
+                    <img src="/img/justflags/ipad-home.jpg" alt="Just Flags on iPad: a grid of flag cards starting with Afghanistan, under an A to Z bar" width="1600" height="1200" loading="lazy">
+                </div>
+            </div>
+        </article>
+
+        <article class="ap-app is-calfeed">
+            <div class="ap-app-body">
+                <div class="ap-app-head">
+                    <img src="/img/calfeed/icon.png" alt="CalFeed app icon" width="72" height="72">
+                    <div>
+                        <h2>CalFeed</h2>
+                        <p class="ap-platform">Mac menu bar app · macOS 14+</p>
+                        <span class="ap-status is-soon">Coming soon</span>
+                    </div>
+                </div>
+                <p class="ap-tagline">Your Mac's calendars, as a feed on your home network.</p>
+                <p>Tick the Apple Calendar calendars you want to share and CalFeed serves them as a standard ICS feed on your local network, ready for Home Assistant or anything that subscribes to a calendar URL.</p>
+                <ul class="ap-points">
+                    <li>Stays on your network, with no outbound connections</li>
+                    <li>Rebuilds whenever your calendars change</li>
+                    <li>Optional access token and custom port</li>
+                </ul>
+                <div class="ap-actions">
+                    <a class="ap-button" href="/calfeed/">Learn about CalFeed</a>
+                    <a class="ap-link" href="/calfeed/support/">Support →</a>
+                </div>
+            </div>
+            <div class="ap-app-visual">
+                <div class="ap-flow">
+                    <span>Apple Calendar</span><b aria-hidden="true">↓</b><span class="is-app">CalFeed</span><b aria-hidden="true">↓</b><span>Home Assistant</span>
+                </div>
+<div class="ap-code" aria-label="Example feed request"><span class="k">$</span> curl http://my-mac.local:8765/calendar.ics
+BEGIN:VCALENDAR
+BEGIN:VEVENT
+SUMMARY:<span class="v">Football training</span>
+DTSTART:<span class="v">20261213T100000Z</span>
+END:VEVENT
+<span class="c">…</span>
+END:VCALENDAR</div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="ap-contact">
+    <div class="ap-wrap">
+        <h2>Get in touch</h2>
+        <p>Questions, ideas or bug reports? Each app has a support page: <a href="https://justflags.app/support.html">Just Flags</a> · <a href="/calfeed/support/">CalFeed</a>.</p>
+    </div>
+</section>

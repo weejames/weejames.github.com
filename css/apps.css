@@ -1,0 +1,176 @@
+:root {
+    --bg: #ffffff;
+    --bg-soft: #f5f5f7;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --text-soft: #5f5e5a;
+    --line: #e3e2dd;
+    --accent: #185fa5;
+    --flags: #e0752d;
+    --flags-tint: #fff4ea;
+    --calfeed: #185fa5;
+    --calfeed-tint: #eaf2fb;
+    --live: #1f7a4d;
+    --live-tint: #e6f4ec;
+    --code-bg: #2c2c2a;
+    --code-text: #d3d1c7;
+    --code-key: #5dcaa5;
+    --code-value: #fac775;
+    --radius: 22px;
+    color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #111111;
+        --bg-soft: #1c1c1e;
+        --card: #18181a;
+        --text: #f2f2f2;
+        --text-soft: #a1a1a6;
+        --line: #2e2e30;
+        --accent: #64a8f0;
+        --flags: #f0954f;
+        --flags-tint: #2b1e14;
+        --calfeed: #64a8f0;
+        --calfeed-tint: #142233;
+        --live: #5fcf96;
+        --live-tint: #13291e;
+        --code-bg: #0b0b0c;
+    }
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--bg-soft);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3 { line-height: 1.15; letter-spacing: -0.015em; }
+
+.ap-wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+.ap-nav { background: var(--bg); border-bottom: 1px solid var(--line); }
+.ap-nav-inner { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+.ap-brand { color: var(--text); font-weight: 600; }
+.ap-nav nav a { color: var(--text-soft); margin-left: 22px; font-size: 15px; }
+.ap-nav nav a[aria-current] { color: var(--text); }
+
+.ap-hero { background: var(--bg); padding: 88px 0 72px; text-align: center; }
+.ap-eyebrow { color: var(--text-soft); font-size: 15px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; margin: 0 0 14px; }
+.ap-hero h1 { font-size: 54px; margin: 0 auto 18px; max-width: 760px; letter-spacing: -0.025em; }
+.ap-lede { font-size: 21px; color: var(--text-soft); margin: 0 auto; max-width: 600px; }
+
+.ap-apps { padding: 56px 0 24px; }
+
+.ap-app {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 40px;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 40px;
+    margin-bottom: 32px;
+    overflow: hidden;
+}
+.ap-app.is-flags { --tone: var(--flags); --tint: var(--flags-tint); }
+.ap-app.is-calfeed { --tone: var(--calfeed); --tint: var(--calfeed-tint); }
+
+.ap-app-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.ap-app-head img { border-radius: 16px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
+.ap-app-head h2 { font-size: 30px; margin: 0; }
+.ap-platform { margin: 2px 0 0; color: var(--text-soft); font-size: 15px; }
+
+.ap-status { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.ap-status.is-live { background: var(--live-tint); color: var(--live); }
+.ap-status.is-soon { background: var(--bg-soft); color: var(--text-soft); }
+
+.ap-app-body > .ap-tagline { font-size: 22px; font-weight: 600; line-height: 1.3; margin: 0 0 12px; color: var(--text); }
+.ap-app-body > p { color: var(--text-soft); margin: 0 0 18px; }
+
+.ap-points { list-style: none; padding: 0; margin: 0 0 28px; }
+.ap-points li { position: relative; padding-left: 28px; margin-bottom: 8px; font-size: 16px; }
+.ap-points li::before {
+    content: "";
+    position: absolute; left: 0; top: 5px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L19 7'/%3E%3C/svg%3E") center / 11px no-repeat;
+    box-shadow: inset 0 0 0 1.5px var(--tone);
+}
+
+.ap-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.ap-button {
+    display: inline-block;
+    background: var(--tone);
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+}
+.ap-button:hover { text-decoration: none; opacity: 0.9; }
+.ap-link { font-weight: 600; font-size: 16px; color: var(--tone); }
+
+.ap-app-visual {
+    background: var(--tint);
+    border-radius: 18px;
+    padding: 32px;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ap-ipad {
+    background: #1d1d1f;
+    border-radius: 22px;
+    padding: 10px;
+    box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.45);
+}
+.ap-ipad img { display: block; width: 100%; height: auto; border-radius: 13px; }
+
+.ap-flow { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-bottom: 22px; }
+.ap-flow span { border: 1px solid var(--line); border-radius: 10px; padding: 7px 16px; font-size: 15px; background: var(--card); }
+.ap-flow .is-app { border-color: var(--tone); color: var(--tone); font-weight: 600; }
+.ap-flow b { color: var(--text-soft); font-weight: 400; line-height: 1; }
+
+.ap-code {
+    background: var(--code-bg);
+    color: var(--code-text);
+    border-radius: 14px;
+    padding: 18px 20px;
+    font: 13px/1.7 ui-monospace, "SF Mono", Menlo, monospace;
+    overflow-x: auto;
+    white-space: pre;
+}
+.ap-code .k { color: var(--code-key); }
+.ap-code .v { color: var(--code-value); }
+.ap-code .c { color: #888780; }
+
+.ap-contact { text-align: center; padding: 32px 0 72px; }
+.ap-contact h2 { font-size: 26px; margin: 0 0 8px; }
+.ap-contact p { color: var(--text-soft); margin: 0; }
+
+.ap-footer { background: var(--bg); border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 14px; color: var(--text-soft); }
+.ap-footer p { margin: 0; }
+
+@media (max-width: 860px) {
+    .ap-app { grid-template-columns: 1fr; padding: 28px; gap: 28px; }
+    .ap-hero h1 { font-size: 42px; }
+}
+
+@media (max-width: 600px) {
+    .ap-hero { padding: 60px 0 48px; }
+    .ap-hero h1 { font-size: 34px; }
+    .ap-lede { font-size: 18px; }
+    .ap-app { padding: 22px; border-radius: 18px; }
+    .ap-app-visual { padding: 18px; }
+}
