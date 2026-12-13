@@ -17,7 +17,7 @@ description: Help with setting up and using BroadCal.
     <ol>
         <li>Open BroadCal and allow full Calendar access.</li>
         <li>Select the calendars you want to publish in the menu bar panel.</li>
-        <li>Copy the feed URL and add it wherever you want to subscribe, for example Home Assistant's Remote Calendar integration.</li>
+        <li>Click Copy next to a feed address in the menu bar panel and add it wherever you want to subscribe, for example Home Assistant's Remote Calendar integration.</li>
     </ol>
     <p>Your feed is at <code>http://&lt;your-mac&gt;:8765/calendar.ics</code>, and a status page is at <code>http://&lt;your-mac&gt;:8765/health</code>.</p>
 
@@ -35,7 +35,7 @@ description: Help with setting up and using BroadCal.
 
     <details>
         <summary>BroadCal says calendar access is off</summary>
-        <p>Open System Settings → Privacy &amp; Security → Calendars and give BroadCal full access. BroadCal's settings have a button that takes you straight there.</p>
+        <p>Click Manage Permissions… in the menu bar panel or in Settings › General. It opens System Settings → Privacy &amp; Security → Calendars, where you can give BroadCal full access.</p>
     </details>
 
     <details>
@@ -45,17 +45,17 @@ description: Help with setting up and using BroadCal.
 
     <details>
         <summary>I get "Forbidden" when I open the feed</summary>
-        <p>You've set an access token. Add <code>?token=</code> followed by your token to the end of the URL. The URL BroadCal copies for you already includes it.</p>
+        <p>You've set an access token, so the URL needs <code>?token=</code> followed by your token on the end. BroadCal hides the token in the addresses it shows you, but the Copy button copies the full address, token included. You can reveal, copy or regenerate the token in Settings › Server. If you regenerate it, update the URL wherever you've subscribed.</p>
     </details>
 
     <details>
         <summary>BroadCal says the port is in use</summary>
-        <p>Another app is already using port 8765. Quit that app, or choose a different port in BroadCal's settings and update the URL wherever you've subscribed.</p>
+        <p>Another app is already using port 8765. Quit that app and click Retry, or click Change Port… to pick a different port in Settings › Server. Then update the URL wherever you've subscribed.</p>
     </details>
 
     <details>
         <summary>A change in Calendar isn't showing up</summary>
-        <p>BroadCal updates its feed within a few seconds of a change. Apps that subscribe to the feed check it on their own schedule, though, so it may take a while to appear there. Check the refresh settings in the app you're subscribing from.</p>
+        <p>BroadCal updates its feed within a few seconds of a change, and you can click Refresh Feed in the menu bar panel to rebuild it straight away. Apps that subscribe to the feed check it on their own schedule, though, so it may take a while to appear there. Check the refresh settings in the app you're subscribing from.</p>
     </details>
 
     <details>
